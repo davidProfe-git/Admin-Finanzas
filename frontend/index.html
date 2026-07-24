@@ -1,34 +1,46 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>admin gasto</title>
-
+    <title>Administración de gastos</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <h1>Administración de gastos</h1>
-    <div class="formulario">
-        <div class="campo">
-            <input type="text" placeholder="Monto">
-        </div>
-        <div class="campo">
-            <input type="date">
-        </div>
-        <div class="campo">
-            <select name="" id="">
-                <option value="">freelance</option>
-                <option value="">salario</option>
-                <option value="">alimentacion</option>
-                <option value="">transporte</option>
-                <option value="">arriendo</option>
-                <option value="">otros</option>
-            </select>
-        </div>
-        <div class="campo">
-            <button>Ingreso</button>
-            <button>gastos</button>
-        </div>
-    </div>
+    <main class="contenedor-principal">
+        <section class="panel">
+            <h1 class="titulo-principal">Administración de gastos</h1>
+            <p class="subtitulo">Registra tus ingresos y gastos con claridad y estilo.</p>
+
+            <form class="formulario" id="formulario-gastos">
+                <div class="campo">
+                    <label class="etiqueta" for="monto">Monto</label>
+                    <input id="monto" type="text" placeholder="Ej: 250000">
+                </div>
+
+                <div class="campo">
+                    <label class="etiqueta" for="fecha">Fecha</label>
+                    <input id="fecha" type="date">
+                </div>
+
+                <div class="campo">
+                    <label class="etiqueta" for="categoria">Categoría</label>
+                    <select id="categoria" name="categoria">
+                        <option value="freelance">Freelance</option>
+                        <option value="salario">Salario</option>
+                        <option value="alimentacion">Alimentación</option>
+                        <option value="transporte">Transporte</option>
+                        <option value="arriendo">Arriendo</option>
+                        <option value="otros">Otros</option>
+                    </select>
+                </div>
+
+                <div class="campo campo-acciones">
+                    <button class="boton boton-ingreso" type="button">Ingreso</button>
+                    <button class="boton boton-gasto" type="button">Gasto</button>
+                </div>
+            </form>
+        </section>
+    </main>
 </body>
 </html>
